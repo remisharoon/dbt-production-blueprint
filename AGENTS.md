@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## Cross-project delivery gates
+
+Follow the globally configured `@issue-to-release` workflow for every file-changing task in this project. It supplements these project-specific constraints; it never waives them.
+
 This repository is a production-grade dbt blueprint for Snowflake. Use this file as the source of truth for working conventions, run commands, and project layout.
 
 **Stack**
