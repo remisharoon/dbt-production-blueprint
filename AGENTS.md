@@ -77,3 +77,7 @@ dbt build --select state_modified_plus --state path/to/previous/manifest
 - Do not remove seeds or tests without replacing their intent.
 - Keep model contracts and column data types aligned with SQL output.
 - Update exposures when marts or dashboards change.
+
+## Issue tracking
+
+Use Beads (`bd`) for new work. Start with `bd prime`; use `bd ready`, `bd create`, `bd show`, `bd update <id> --claim`, and `bd close <id>`. Existing Linear/GitHub issues remain historical; do not migrate or duplicate them.
