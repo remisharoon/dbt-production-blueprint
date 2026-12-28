@@ -224,3 +224,10 @@ __marimo__/
 dbt_packages/
 target/
 logs/
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*
